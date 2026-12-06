@@ -1,0 +1,33 @@
+# 使用许可 / License
+
+Figure Skating Legends 中文界面优化（下称「本项目」）
+版权所有 © 2026 牛肉面 (BeefNoo)。保留所有权利。
+
+## 允许
+
+- 下载、安装，在自己合法拥有的游戏副本上使用。
+- 阅读、修改 `source/` 里的源码，用于个人学习。
+- 在非商业的社区讨论中转载安装包，须保留本文件并注明出处链接。
+
+## 禁止
+
+- 任何形式的商业使用，包括但不限于：售卖、付费下载、付费代安装、捆绑进付费产品、广告变现、放在付费墙后分发。
+- 修改后以付费产品或付费服务的形式分发。
+- 移除或篡改版权声明后重新分发。
+
+## 说明
+
+本项目按现状提供，不附带任何担保，使用风险由使用者自负。
+《Figure Skating Legends》的游戏本体及其素材版权归 Tomas Daugela 所有，本项目与官方没有隶属关系。
+加载器使用 UnityDoorstop，遵循 LGPL-3.0，完整文本见 `licenses/UnityDoorstop-LGPL.txt`。
+
+## English summary
+
+Free for personal, non-commercial use. Read and modify the source for learning; share the
+installer in non-commercial community discussions with this file and a link back.
+
+Not allowed: selling it, paid downloads, paid installation services, bundling it into a paid
+product, ad revenue, paywalled redistribution, or redistributing modified copies for money.
+
+Provided as is, without warranty. The game and its assets belong to Tomas Daugela; this project
+is not affiliated with the developer.

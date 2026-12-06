@@ -1,0 +1,6 @@
+/source/build/
+/dist/
+/artwork/generated/
+/artwork/offscreen-profile/
+__pycache__/
+*.pyc

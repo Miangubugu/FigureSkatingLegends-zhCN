@@ -1,0 +1,10 @@
+# Preserve the released installer, text assets and program sources byte for byte.
+* -text
+*.dll binary
+*.png binary
+*.jpg binary
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/artwork export-ignore
+/MAINTAINING.md export-ignore
+/ROADMAP.md export-ignore
