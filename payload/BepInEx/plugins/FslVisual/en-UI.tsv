@@ -1,0 +1,405 @@
+# Chinese caption / English caption; \n = newline, \s = joining space, \0 = empty.
+比赛用时	Program time
+技术累计	Technical total
+速度	Speed
+单人比赛	Singles
+自由滑	Free skate
+短节目	Short program
+本次	Last
+倒滑	Backward
+前滑	Forward
+申报的下一跳	Next declared jump
+当前跳跃	Selected jump
+跳跃	Jumps
+后外点冰 · 后外结环	Toe loop · Loop
+后内结环 · 后内点冰	Salchow · Flip
+勾手跳	Lutz
+阿克塞尔跳	Axel
+切换键	Cycle
+按赛前跳跃计划自动选择	Follows your declared jump order
+第 	#
+ 组　　 	     ·\s\s\s
+ 切换	 to switch
+冰上转身后可选倒滑跳跃组	Turn on the ice to choose a backward jump
+追平榜首需	To tie the leader
+跳跃重复限制	Jump repetition limit
+后半程 · 跳跃加分	Second half · Jump bonus
+收起详情	Hide details
+比赛详情	Event details
+旋转	Spins
+步法	Steps
+基础	Base
+执行	GOE
+领先技术分	Leading TES
+拾取	Pickups
+联跳	Combos
+体力	Stamina
+音乐拍点 · 准备落冰	Music cue · Prepare to land
+音乐拍点 · 此刻落冰	Music cue · Land now
+音乐拍点 · 已过	Music cue · Passed
+后外点冰跳	Toe loop
+后外结环跳	Loop
+后内结环跳	Salchow
+后内点冰跳	Flip
+返回总榜	Overall standings
+返回	Back
+排名	Standings
+返回排名	Back to standings
+自由滑动作明细	Free skate elements
+自由滑执行分	Free skate GOE
+查看排名	View standings
+继续自由滑	Continue to free skate
+查看总成绩	Overall results
+查看领奖台	View podium
+短节目排名	Short program standings
+自由滑排名	Free skate standings
+两段总成绩	Combined results
+动作明细	Element details
+执行分明细	GOE breakdown
+返回大厅	Return to lobby
+每周锦标赛	Weekly championship
+节目内容分	Program components
+技术动作	Technical elements
+技术分	Technical score
+三连跳	Three-jump combos
+造型预设	Outfit presets
+选手	Skater
+冰场	Rink
+步法编舞	Step choreography
+拾取编排	Pickup layout
+选曲	Music selection
+姿势	Poses
+教练	Coaches
+赛季记录	Season records
+重复跳规则	Jump repetition rules
+基础分	Base value
+执行分	Grade of execution
+动作合计	Element total
+当前得分	Current score
+领先得分	Leader's score
+肤色	Skin tone
+发型	Hair
+上衣	Top
+下装	Bottoms
+冰鞋	Skates
+滑行轨迹	Skate trail
+纹理	Textures
+道具	Props
+地区组	Regional division
+入门组	Beginner division
+待赛 · 自由滑	Up next · Free skate
+可参赛 · 短节目	Ready · Short program
+先完成冰上教学	Finish the ice tutorial
+请先完成当前赛事	Finish the current event
+入门组夺冠解锁	Win Beginner to unlock
+进入赛前准备	Prepare to skate
+开始冰上教学	Start tutorial
+当前组别未开放	Division locked
+上冰	Skate
+选手姓名	Skater name
+女子单人滑	Women's singles
+男子单人滑	Men's singles
+跳过赛季	Skip season
+三倍经验	Triple XP
+存档管理	Save data
+赛事入口	Events
+节目与编排	Programs & choreography
+其他选项	More options
+商店	Shop
+完整版	Full version
+评价游戏	Rate the game
+奖励经验	Bonus XP
+英语	English
+俄语	Russian
+大奖赛第一站	Grand Prix I
+大奖赛第二站	Grand Prix II
+大奖赛总决赛	Grand Prix Final
+世界锦标赛	World Championships
+传奇杯	Legends Cup
+超级杯	Super Cup
+神秘杯	Mystery Cup
+超级挑战杯	Mega Cup
+往届杯	Past Cup
+赛季积分	Season points
+选手换装	Skater wardrobe
+挑战	Challenges
+制作人员	Credits
+多人比赛	Multiplayer
+宝箱	Chest
+兑换	Redeem
+获奖选手	Winners
+玩法与规则	How to play
+存档	Save
+音乐导入	Music import
+游戏选项	Game options
+其他赛事	Other events
+大奖赛赛季	Grand Prix season
+锦标赛与杯赛	Championships & cups
+更多选项	More options
+全部赛事	All events
+赛事说明	Event guide
+全部赛事入口	All events
+单人组别	Singles divisions
+教程	Tutorial
+赛季说明	Season guide
+全部游戏选项	All game options
+当前不可用	Unavailable
+赛前准备	Event preparation
+节目时限   4 分 10 秒	Time limit   4:10
+节目时限   2 分 40 秒	Time limit   2:40
+开始短节目	Skate short program
+练习节目	Program practice
+赛前设置	Event settings
+练习短节目	Practice short program
+练习自由滑	Practice free skate
+跳跃计划（申报）	Declare jumps
+提前选好本场打算完成的跳跃。	Choose the jumps you plan to attempt.
+比赛服装	Competition outfit
+教练卡	Coach cards
+载入已保存的教练卡组合。	Load a saved set of coach cards.
+快速跳跃	Fast jumps
+查看比赛要求	Program requirements
+返回赛前	Back to event
+自由滑要求	Free skate requirements
+短节目要求	Short program requirements
+获得钥匙的概率	Chance to win a key
+返回设置	Back to settings
+尚无比赛服装预设。可在大厅的「选手」页面保存服装。	Save an outfit under Skater in the lobby to use it here.
+尚无教练卡组合。可在大厅的「节目 → 教练」页面保存组合。	Save coach cards under Programs → Coaches in the lobby.
+快速跳跃     开启	Fast jumps     On
+快速跳跃     关闭	Fast jumps     Off
+正在读取本场节目要求…	Loading program requirements…
+赛事经验	Event XP
+总榜	Overall standings
+ 名	\0
+总成绩	Overall score
+本段总分	Segment score
+成绩	Results
+个人最佳	Personal best
+扣分	Deductions
+总排名	Overall standings
+收起分项	Hide scores
+展开分项	Show scores
+名次	Rank
+上一页	Previous
+下一页	Next
+我的总成绩	My total
+我的	My\s
+序号	No.
+执行等级（−5～+5）	GOE (−5 to +5)
+执行分加减	GOE points
+本段没有已判分的技术动作	No scored elements in this segment
+节目内容	Program components
+滑行技术	Skating skills
+表演	Presentation
+编排	Composition
+系数	Factor
+平均执行等级	Average GOE
+执行分合计	Total GOE
+本段尚无裁判记录	No judging record for this segment
+新纪录	New record
+Steam 错误	Steam error
+返回造型预设	Back to outfit presets
+裙装	Skirt
+随机造型	Random outfit
+按住约 1.6 秒，松开起跳	Hold 1.6 s, then release to jump
+按约半秒，松开起跳	Hold 0.5 s, then release to jump
+按约 1.3 秒，松开起跳	Hold 1.3 s, then release to jump
+按约 1 秒，松开起跳	Hold 1 s, then release to jump
+按约 1.8 秒，松开起跳	Hold 1.8 s, then release to jump
+按约 2.8 秒，松开起跳	Hold 2.8 s, then release to jump
+向前滑行起跳，空中按住 Q 转体。	Take off forward. Hold Q in the air to rotate.
+超过 1 秒会跳成后外结环。	Hold longer than 1 s for a loop.
+短于 1 秒会跳成后外点冰。	Hold less than 1 s for a toe loop.
+超过 1.5 秒会跳成后内点冰。	Hold longer than 1.5 s for a flip.
+短于 1.5 秒会跳成后内结环。	Hold less than 1.5 s for a salchow.
+倒滑起跳，注意蓄力和落冰时机。	Take off backward. Time your release and landing.
+后外点冰／后外结环	Toe loop / Loop
+后内结环／后内点冰	Salchow / Flip
+倒滑 · 第 	Backward · Group\s
+ 组 · 	 ·\s
+前滑 · 阿克塞尔跳	Forward · Axel
+编排接续步	Choreographic sequence
+接续步	Step sequence
+六种跳跃	Six jumps
+六种跳跃均已完成	All six jumps complete
+接下来练习连续起跳。	Next, link two jumps together.
+准备练习联跳	Get ready for combinations
+练习进度	Practice progress
+6 / 6 种	6 / 6 types
+当前　	Selected ·\s
+腾空后按住转体	Hold to rotate in the air
+对准落冰方向，留意这一跳的判定。	Face the landing direction and check your score.
+转身，切换为倒滑	Turn to skate backward
+转身，切换为前滑	Turn to skate forward
+倒滑后再选择跳跃组。	Skate backward, then select a jump group.
+向前滑行时可做阿克塞尔跳。	Skate forward to perform an Axel.
+切换跳跃组	Cycle jump group
+选到「	Select\s
+」再起跳。	 before takeoff.
+练习	Practice\s
+本项进度	This jump
+Q  空中转体      Tab  切换跳跃组	Q  Rotate in air      Tab  Cycle jump group
+已完成 	Completed\s
+ / 6 种	 / 6 types
+移动	Movement
+滑行中转一次身	Turn once while gliding
+当前　倒滑	Selected · Backward
+当前　前滑	Selected · Forward
+滑行时轻按一次	Tap once while gliding
+按住 W、A、S 或 D 滑行，轻按 Q 转身。	Use WASD to skate. Tap Q to turn.
+接下来练习	Up next
+第一次跳跃	First jump
+空格  冲刺	Space  Sprint
+试一次后外点冰跳	Try a toe loop
+起跳次数	Jumps attempted
+把两次跳跃连起来	Link two jumps
+红线还在时，接第二跳	Jump on the red line
+第一跳落冰后保持滑行，沿冰上红线接跳。	Keep gliding after landing. Jump again on the red line.
+已完成联跳	Completed combos
+Q  空中转体      空格  冲刺	Q  Rotate in air      Space  Sprint
+滑进数字圈再转身	Turn inside a circle
+当前预选　	Selected ·\s
+现在转身，收下步点	Turn now to earn step points
+先把冰刀滑进数字圈	Skate into a numbered circle
+圈内按 Q 收下 +1 至 +4，8 个步点升一级。	Press Q inside for 1–4 step points. Reach 8 for level 1.
+本套步点	Sequence points
+ 点	 pts
+WASD  滑行      Q  圈内转身	WASD  Glide      Q  Turn inside circle
+滑过蓝圈和绿圈	Cross blue and green circles
+滑过彩圈，自动做动作	Skate through to trigger a move
+蓝圈触发编排，绿圈触发编舞。绕开黑圈。	Blue triggers a move, green a choreographic step. Avoid black.
+本套已过圈	Circles collected
+ 个	 collected
+原地旋转	Stationary spins
+练习三次旋转	Complete three spins
+右 Ctrl	Right Ctrl
+按住开始旋转	Hold to start spinning
+用 Q 转体，松开旋转键后查看本次得分。	Rotate with Q. Release the spin key to see your score.
+已完成旋转	Spins completed
+Tab  切换旋转动作      Q  转体	Tab  Cycle spin      Q  Rotate
+技术练习完成	Skills complete
+你已练完跳跃、步法和旋转。	You've practiced jumps, steps and spins.
+接下来拾取冰面标记	Next, collect ice markers
+标记出现后，滑过去就能拾取。	Skate through a marker to collect it.
+下一项	Up next
+冰面标记	Ice markers
+10 个标记已集齐	All 10 markers collected
+任取 10 个冰面标记	Collect 10 ice markers
+冰上共投放 	Markers on the ice:\s
+ 个标记	\0
+滑向彩色标记。	Glide toward a colored marker.
+滑过标记即可拾取	Skate through a marker to collect it
+每种颜色都算 1 个。集齐 10 个进入音乐练习。	Each color counts as one. Collect 10 to start music practice.
+已拾取	Collected
+音乐性	Musicality
+提前跳，在亮区落冰	Land on the beat
+提前起跳	Jump before the beat
+空中转体，准备落冰	Rotate, then prepare to land
+瞄准倒计时归零的那一刻落冰，最高 +3。	Land as the countdown reaches zero for up to +3.
+音乐性得分	Musicality points
+冰上教学已达标	Ice tutorial complete
+本次音乐性目标为 6 分。	The musicality target is 6 points.
+即将进入结算	Results coming up
+可以返回大厅参赛，或再练一次。	Return to the lobby to compete, or practice again.
+开始一套	Start a\s
+开始	Start\s
+切换到	Switch to\s
+滑过绿圈触发编舞，黑圈会让你失衡。	Green triggers choreography. Black knocks you off balance.
+滑进 +1 至 +4 的数字圈，进圈后按 Q。	Enter a numbered circle (+1 to +4), then press Q.
+本套结束时	At the end
+自动结算	Scored automatically
+Tab  切换动作	Tab  Cycle move
+燕式旋转	Camel spin
+蹲踞旋转	Sit spin
+躬身旋转	Layback spin
+编排旋转	Choreographic spin
+联合旋转	Combination spin
+摇杆	Stick
+跳跃键	Jump
+转体键	Turn
+编排键	Choreography
+旋转键	Spin
+冲刺键	Sprint
+按左摇杆	Press left stick
+按右摇杆	Press right stick
+小键盘 Enter	Numpad Enter
+空格	Space
+左 Ctrl	Left Ctrl
+左 Shift	Left Shift
+右 Shift	Right Shift
+已转 	Spun\s
+ 秒	 s
+等级 	Level\s
+圈数 	Revolutions\s
+剩余 	Remaining\s
+平均速度	Average speed
+步点	Step points
+均速	Avg. speed
+本项 	This jump\s
+目标仍是	Target:\s
+你跳了	You jumped:\s
+步点 +	Step points +
+本套 	This sequence\s
+这个圈滑过了 · 下一个圈内再按转体键	Missed circle · Turn inside the next one
+绿圈 · 已触发编舞	Green · Choreography triggered
+黑圈 · 摔倒	Black · Fall
+黑圈 · 失去平衡	Black · Lost balance
+蓝圈 · 已完成编排动作	Blue · Choreographic move
+已完成编排动作	Choreographic move complete
+橙色火箭 · 已加速	Orange rocket · Speed boost
+黄色标记 · 已恢复体力	Yellow · Stamina restored
+绿色标记 · 已转身	Green · Direction reversed
+蓝色标记 · 已做基础动作	Blue · Basic move
+已触发动作	Move triggered
+踩中亮区	On the beat
+落早了	Landed early
+落晚了	Landed late
+本次音乐性 +	Musicality +
+累计 	Total\s
+落冰在拍点窗口外 · 本次音乐性 +0	Outside the beat window · Musicality +0
+前方数字圈 · 冰刀进圈后按转体键	Numbered circle ahead · Enter, then press Turn
+蓝圈 · 滑过做编排动作	Blue circle · Glide through for a move
+绿圈 · 滑过自动做编舞	Green circle · Glide through for choreography
+黑圈 · 绕开旋转障碍	Black circle · Avoid the spinning obstacle
+蓝色标记 · 滑过做基础动作	Blue · Glide through for a basic move
+黄色标记 · 滑过恢复体力	Yellow · Glide through for stamina
+橙色火箭 · 滑过短时加速	Orange rocket · Glide through for a speed boost
+绿色标记 · 滑过转身	Green · Glide through to reverse
+上冰参赛   /   冰上教学	Skate   /   Ice tutorial
+练习用时	Practice time
+F2  技术信息	F2  Technical info
+动作示范	Show demo
+上冰参赛   /   教学	Skate   /   Tutorial
+开始上冰	Start skating
+再练一次	Practice again
+原版语言	Voice language
+目标 6	Target 6
+冰上教学	Ice tutorial
+冰上教学完成	Ice tutorial complete
+从滑行、跳跃开始，练到跟随音乐落冰。	Practice gliding, jumping and landing on the beat.
+返回大厅，即可参加入门组比赛。	Return to the lobby to enter the Beginner division.
+收起示范	Hide demo
+转体	Rotate
+选择	Select
+冲刺	Sprint
+步点 8 / 18 / 28 / 38 对应 1 至 4 级；过圈速度影响执行分。	8 / 18 / 28 / 38 points unlock levels 1–4. Circle speed affects GOE.
+蓝圈和绿圈自动触发动作；圈数与过圈速度影响执行分。	Blue and green trigger moves. Circle count and speed affect GOE.
+蓝色做基础动作　黄色恢复体力\n橙色短时加速　绿色转身	Blue: basic move     Yellow: stamina\nOrange: speed boost     Green: reverse
+落冰时计音乐性；亮区 +3，两次满分即可达标。	Musicality is scored at landing. Two +3 landings meet the target.
+冰刀已进圈 · 现在按 	Inside circle · Press\s
+ 转身	 to turn
+阿克塞尔 A	Axel A
+后外点冰 T	Toe loop T
+后外结环 Lo	Loop Lo
+后内结环 S	Salchow S
+后内点冰 F	Flip F
+勾手 Lz	Lutz Lz
+本轮投放 	Spawned:\s
+ 个冰面标记	 ice markers
+等待下一次音乐机会	Waiting for the next music cue
+准备落冰	Prepare to land
+当前拍点   ·   现在落冰	On the beat   ·   Land now
+本次拍点已过	Beat window passed
+收起信息	Hide info
+技术信息	Technical info
